@@ -1,0 +1,178 @@
+/* 1. Algemene basis en paginalayout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.content-row::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* 2. Topgebied (header) */
+.top-banner {
+    position: relative;
+    height: 200px;
+    background: url("images/bgsky3.jpg") center/cover no-repeat;
+    text-align: center;
+    color: darkblue;
+    overflow: hidden;
+}
+
+.top-title,
+.top-subtitle {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+}
+
+.top-title {
+    padding-top: 15px;
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.top-subtitle {
+    margin-top: 10px;
+    font-size: 240%;
+    font-weight: bold;
+}
+
+.top-plane {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 2;
+}
+
+/* 3. Hoofdgebied (main, introductie en galerij) */
+.main-content {
+    float: left;
+    width: calc(75% - 10px);
+    margin-right: 10px;
+}
+
+.intro-section {
+    background-color: #ffffff;
+    color: #000000;
+    text-align: justify;
+}
+
+.intro-section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.intro-logo {
+    float: left;
+    margin: 20px 20px 20px 20px;
+}
+
+.intro-text {
+    margin: 0;
+    padding: 20px 30px 20px 0;
+}
+
+.intro-highlight {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.gallery-section {
+    background-color: #999999;
+    padding: 20px;
+    font-size: 0; /* Voorkomt ongewenste witruimte tussen inline-block kaders */
+}
+
+.photo-card {
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 20px 20px 0;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px dashed #999999;
+    outline: 1px dashed #ffffff;
+    outline-offset: -1px;
+}
+
+.photo-image {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* 4. Nieuwsgebied (sidebar) */
+.news-sidebar {
+    float: right;
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+
+.news-title {
+    margin: 0;
+    padding: 6px 10px;
+    background-color: blue;
+    color: #ffffff;
+    text-align: center;
+    font-size: 120%;
+}
+
+.news-text {
+    margin: 10px 0 16px 0;
+    padding: 0 10px;
+    color: #666666;
+    font-size: 90%;
+}
+
+/* 5. Onderkant en copyright (footer) */
+.bottom-area {
+    background-color: #666666;
+    color: #ffffff;
+    line-height: 2em;
+    padding: 15px 0;
+}
+
+.bottom-area::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.footer-block {
+    float: left;
+    margin-left: 120px;
+}
+
+.footer-block a {
+    color: #ffffff;
+}
+
+.footer-block a:hover {
+    color: red;
+}
+
+.copyright-area {
+    background-color: #ffffff;
+    color: #000000;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.copyright-area p {
+    margin: 0;
+}

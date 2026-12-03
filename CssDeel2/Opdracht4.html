@@ -1,32 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="nl">
+<style>
+    body {
+        font-family: Verdana, sans-serif;
+        font-size: 1.1em;
+        background-color: silver;
+        color: darkblue;
+    }
+
+    h1 {
+        font-variant: small-caps;
+        background-color: red;
+    }
+
+    a:hover {
+        border: 2px solid darkblue;
+        padding: 2px 4px;
+    }
+
+    .stippeltjesrand {
+        border: 1px dotted darkblue;
+    }
+</style>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Development I - Labo 6</title>
+    <title>Labo 6 - CSS</title>
     <link rel="stylesheet" href="stijl.css">
 </head>
 <body>
 
-<h1>Welkom op mijn oefenpagina</h1>
+<h1>Hoofding 1</h1>
 
-<p>
-    Paragraaf 1
-</p>
+<p>Paragraaf 1</p>
 
-<p class="dotted-border">
-    Paragraaf 1
-<h2>Belangrijke onderdelen</h2>
-<ul>
-    <li>Een hoofding op niveau 1 (h1)</li>
-    <li class="stippeltjesrand">Een ongenummerde lijst met opsommingstekens</li>
-    <li>Een werkende hyperlink met hover-effect</li>
-    <li>Meerdere paragrafen tekst</li>
+<p class="stippeltjesrand">Paragraaf 2</p>
+
+<p class="stippeltjesrand">Paragraaf 3</p>
+
+<ul class="stippeltjesrand">
+    <li>Item 1</li>
+    <li class="stippeltjesrand">Item 2</li>
+    <li>Item 3</li>
 </ul>
 
 <p>
-    Wil je meer informatie over CSS-eigenschappen? Bezoek dan de
-    <a href="https://developer.mozilla.org/nl/docs/Web/CSS" target="_blank">MDN Web Docs over CSS</a>.
+    <a href="https://www.example.com" target="_blank">Link naar example.com</a>
 </p>
 
 </body>

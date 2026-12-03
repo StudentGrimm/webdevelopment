@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Helvetica, Arial, sans-serif;
+    font-size: 1.2em;
+    margin: 0;
+    padding: 0;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header img#imgHeader {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+#content {
+    width: 70%;
+    float: left;
+}
+
+#elixirs {
+    width: 30%;
+    float: right;
+    padding: 15px 20px;
+}
+
+h1, h2 {
+    color: #007e7e;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+}
+
+/* Andere kleuren voor h1 en h2 binnen Weekly Specials */
+#elixirs h1 {
+    color: #9e472a;
+}
+
+#elixirs h2 {
+    color: #6b4423;
+}
+
+/* Bruine achtergrond bij hover over links in Weekly Specials */
+#elixirs a:hover {
+    background-color: #8b4513;
+    color: #ffffff;
+}
+
+/* Uitgelichte quote/garantieblok */
+.color,
+#guarantee {
+    margin: 30px;
+    padding: 20px;
+    color: #444444;
+    background-color: #a7cece;
+    border: 1px dashed #ffffff;
+}
+
+/* Cursief en vet bij de muzieklijst */
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
+
+footer {
+    clear: both;
+    font-size: 50%;
+    padding: 15px 0;
+}
